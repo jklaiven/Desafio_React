@@ -1,0 +1,51 @@
+body {
+  background-color: #f8f9fa;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.hidden {
+  display: none;
+}
+
+h4 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.table {
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+}
+
+td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+button.btn-warning {
+  color: white;
+  font-weight: bold;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-control[readonly] {
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+}
